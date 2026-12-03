@@ -24,7 +24,7 @@ To create a central, easily accessible place where scouts can find information, 
 
 2. **Install dependencies:**
    ```bash
-   npm install
+   pnpm install
    ```
 
 3. **Set up environment variables:**
@@ -41,7 +41,7 @@ To create a central, easily accessible place where scouts can find information, 
 
 4. **Run the development server:**
    ```bash
-   npm run dev
+   pnpm dev
    ```
 
 5. **Open [http://localhost:3000](http://localhost:3000) in your browser.**
